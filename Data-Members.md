@@ -12,7 +12,7 @@ This page lists all the Data Members in the _Flex()_ class as well as their inte
 * int* expVals&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 		 - Used for the exponential smoothing function
 
 ### int sensorPin  
-This is the value of the pin that you want to read the data in from the Flex Sensor. If you have your circuit hooked up like so:https://cdn.sparkfun.com/assets/learn_tutorials/5/1/1/example_circuit_schem.png
+This is the value of the pin that you want to read the data in from the Flex Sensor. If you have your circuit hooked up like so:
 ![alt text](https://cdn.sparkfun.com/assets/learn_tutorials/5/1/1/example_circuit_schem.png)   
 Then you would use the value 'A0'
 
