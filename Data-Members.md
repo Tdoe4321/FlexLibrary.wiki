@@ -1,15 +1,15 @@
 ## Overview
 
 This page lists all the Data Members in the _Flex()_ class as well as their intended use:
-* int sensorPin&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  	 - The analog pin the Flex sensor is read into 
-* int minInput&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;		 - Min Input on the flex sensors themselves - this is used for calibration on the sensors
-* int maxInput&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  	 - Max Input on the flex sensors themselves - this is used for calibration on the sensors
-* int numReadings&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 	 - The number of reading you want to take into the Averaging / Smoothing Process
-* int readIndex&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 	 - Where we are in the averaging process
-* int smoothingType&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  - Options are: NONE, AVG, RUN_AVG, EXP
-* int weight&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 		 - Weight for the Exponential smoothing process only. Has no effect on other smoothing algorithms.
-* int* vals&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 		 - An array to hold the previous Values	
-* int* expVals&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 		 - Used for the exponential smoothing function
+* int sensorPin
+* int minInput
+* int maxInput
+* int numReadings
+* int readIndex
+* int smoothingType
+* int weight
+* int* vals
+* int* expVals
 
 ### int sensorPin  
 This is the value of the pin that you want to read the data in from the Flex Sensor. If you have your circuit hooked up like so:
