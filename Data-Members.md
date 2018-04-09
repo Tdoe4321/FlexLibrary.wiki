@@ -32,9 +32,16 @@ This is the variable, available to all methods, that represents where we are at 
 This variable tells the _Flex()_ object what kind of smoothing algorithm you want to use. There are currently four different options available in this library: NONE, AVG, RUN_AVG, and EXP. The last three take the data from the Flex Sensor and smooth it out in some way.
 
 * NONE
+  * Does no averaging or smoothing to the data
 * AVG
+  * Takes in a specified number of values, then takes the average all at once
 * RUN_AVG
+  * Takes in a 'running' list of values and calculates the average after each new data entered
 * EXP
+  * Uses a weighted averaging system to allow the user to tune the system
+
+For more information on all these smoothing algorithms, see this link:  
+https://www.megunolink.com/articles/3-methods-filter-noisy-arduino-measurements/
 
 ### int weight
 The weight option currently only comes into play with the EXP smoothing type. It lets the function know how much to effect the smoothing curve. 
