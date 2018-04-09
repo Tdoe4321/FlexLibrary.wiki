@@ -2,7 +2,13 @@
 
 Welcome to the FlexLibrary wiki!
 Here is the latest documentation for the FlexHand Library!
-Please note that the code is still a work in progress, and the documentation is not quite up to date. 
+Please note that the code is still a work in progress. 
+
+## Data Members
+
+An in depth list of data members is located here:
+
+https://github.com/Tdoe4321/FlexLibrary/wiki/Data-Members
 
 ## Download
 
